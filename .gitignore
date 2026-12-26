@@ -1,0 +1,4 @@
+figure/
+run_report.txt
+__pycache__/
+data/*.json

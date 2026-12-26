@@ -1,0 +1,13 @@
+DE total CHP 2003-2024               22 A 1.002/0.94  B 0.530/1.34  C 1.897/0.29 C paper C
+DE general supply 2003-2024          22 A 1.003/1.40  B 0.528/1.60  C 1.897/0.33 C paper C
+SE energy method 2014-2020            7 A 0.848/0.67  B 0.850/0.22  C 0.999/0.02 C paper C
+SE alternative method 2014-2020       7 A 1.053/0.95  B 0.541/0.62  C 1.948/0.03 C paper C
+US 1997-2003                         35 A 0.804/0.66  B 0.395/7.48  C 2.150/3.09 A paper A
+US 2004-2008                         25 A 0.585/3.01  B 0.466/4.34  C 1.308/1.85 TIE paper TIE
+DK coal 1999-2021                    23 A 1.955/0.74  B 0.441/1.55  C 4.424/0.74 TIE 
+DK coal 1999-2021 excl. 2019         22 A 1.992/0.04  B 0.440/1.41  C 4.512/0.16 A 
+DK coal 2022-2025                     4 A 1.246/0.07  B 0.520/3.44  C 2.382/0.83 too few 
+UK national 1994-2025                32 A 0.874/1.49  B 0.490/2.15  C 1.799/0.93 TIE 
+UK technology x fuel                642 A 0.864/14.99  B 0.480/10.58  C 1.836/2.81 C 
+US eGRID 2023 plants                733 A 23.936/62.53  B 1.296/39.45  C 1.334/0.00 C 
+largest relative difference in a constant 3.36e-8 US eGRID 2023 plants A | confirmation verdicts that differ 0
