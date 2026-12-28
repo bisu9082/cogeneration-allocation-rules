@@ -41,11 +41,20 @@ Jin Yoo, Jeongyun Kim, Doo-Hee Lee, Ku Kang
 | `data/valid/new/epa2008.txt` | U.S. Energy Information Administration, Electric Power Annual 2008 | Text extracted from the PDF, U.S. government work |
 | `data/recorded/sweden_2014_2020.csv` | Swedish Energy Agency and Statistics Sweden, EN0105 | Values used only |
 | `data/valid_panels.csv`, panel DK coal | Danish Energy Agency | Yearly sums calculated by us. Original: https://ens.dk/media/8798/download |
+| `data/danish_editions.csv` | Danish Energy Agency | Values used only, from two editions |
 | `data/valid/new/de24.txt` | AG Energiebilanzen, Auswertungstabellen 1990 to 2024 (June 2025) | Rows used only |
 | `data/recorded/abu_dhabi_2021_2025.csv` | Emirates Water and Electricity Company | Values used only |
 | `data/recorded/dubai_2019_2024.csv`, `data/gulf/dewa2024_water.txt` | Dubai Electricity and Water Authority | Values used only |
 
-The data remain subject to the conditions of their issuers. Page and table numbers are given in Section S4 of the Supplementary Material of the article.
+The values and files in `data/` remain subject to the conditions of their issuers, and our licenses below do not change those conditions. Page and table numbers are given in Section S4 of the Supplementary Material of the article.
+
+## License
+| Part | License |
+|---|---|
+| Code: `code/`, `run_all.py` | MIT, see `LICENSE` |
+| Our documents and results: `README.md`, `PROTOCOL_v1.md`, `expected/`, `logs/` | Creative Commons Attribution 4.0 International (CC BY 4.0), see `LICENSE-CC-BY-4.0.txt` |
+| Our own selection, arrangement and sums in `data/valid_panels.csv`, `data/danish_editions.csv` and `data/recorded/` | CC BY 4.0. The issuers' values in them are not covered. |
+| Issuers' files and values in `data/` | Conditions of the issuers, see the table above |
 
 ## Use of artificial intelligence
 The code was written and run by an AI assistant (Claude, Anthropic) under the direction of the authors. See Section 2.5 of the article.
