@@ -1,5 +1,5 @@
 """Run every analysis and figure from the inputs and compare the results with those used in the paper.
-Usage: python run_all.py     (Python 3.10+, numpy, openpyxl, matplotlib; about two minutes)
+Usage: python run_all.py     (Python 3.10+, numpy, openpyxl, matplotlib; about five minutes)
 Writes run_report.txt. Nothing in expected/ is changed."""
 import json,math,os,platform,shutil,subprocess,sys,time
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
@@ -8,7 +8,7 @@ env=dict(os.environ,PYTHONUTF8='1',MPLBACKEND='Agg'); log=[]; ok=True
 def say(s): print(s,flush=True); log.append(s)
 say(f'{time.strftime("%Y-%m-%d %H:%M")}  Python {platform.python_version()}  NumPy {numpy.__version__}  Matplotlib {matplotlib.__version__}  {platform.system()}')
 os.makedirs('figure',exist_ok=True)
-for s in '12_validate_inverse 13_validate_extra 16_confirm 18_simulate 17_confirm_fig 19_sim_fig 27_fig2_fig3 21_stakes_fig1 29_mixing 35_mixing_typical 36_mixing_within_family 22_gulf_fig5 30_sensitivity'.split():
+for s in '12_validate_inverse 13_validate_extra 16_confirm 18_simulate 46_aggregation 47_simulate_nocap 48_danish_revision 49_dependent_errors 50_leave_one_out_windows 51_revision_mixing_fig 17_confirm_fig 19_sim_fig 27_fig2_fig3 21_stakes_fig1 29_mixing 35_mixing_typical 36_mixing_within_family 22_gulf_fig5 30_sensitivity 44_constant_share 53_family_c_shift'.split():
     t=time.time(); r=subprocess.run([sys.executable,f'code/{s}.py'],capture_output=True,text=True,encoding='utf-8',env=env)
     say(f'{s}: exit {r.returncode}, {time.time()-t:.0f} s')
     if r.returncode: say(r.stderr[-1500:]); ok=False

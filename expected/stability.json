@@ -1,0 +1,190 @@
+{
+ "loo": {
+  "Germany, all plants": [
+   "C",
+   22,
+   22
+  ],
+  "Germany, public supply": [
+   "C",
+   22,
+   22
+  ],
+  "Sweden, energy method": [
+   "C",
+   7,
+   7
+  ],
+  "Sweden, second method": [
+   "C",
+   7,
+   7
+  ],
+  "United States, 1997-2003": [
+   "A",
+   35,
+   35
+  ],
+  "United States, 2004-2008": [
+   "TIE",
+   25,
+   25
+  ]
+ },
+ "windows": {
+  "5": {
+   "runs": 28,
+   "right": 9,
+   "tie": 16,
+   "none": 0,
+   "wrong": [
+    "2011-2015: A",
+    "2012-2016: A",
+    "2013-2017: A"
+   ],
+   "smallest_wrong": 8
+  },
+  "6": {
+   "runs": 27,
+   "right": 9,
+   "tie": 17,
+   "none": 0,
+   "wrong": [
+    "2011-2016: A"
+   ],
+   "smallest_wrong": 9
+  },
+  "7": {
+   "runs": 26,
+   "right": 7,
+   "tie": 18,
+   "none": 0,
+   "wrong": [
+    "2011-2017: A"
+   ],
+   "smallest_wrong": 10
+  },
+  "8": {
+   "runs": 25,
+   "right": 6,
+   "tie": 19,
+   "none": 0,
+   "wrong": [],
+   "smallest_wrong": 11
+  },
+  "10": {
+   "runs": 23,
+   "right": 4,
+   "tie": 19,
+   "none": 0,
+   "wrong": [],
+   "smallest_wrong": 10
+  },
+  "15": {
+   "runs": 18,
+   "right": 2,
+   "tie": 16,
+   "none": 0,
+   "wrong": [],
+   "smallest_wrong": 8
+  },
+  "20": {
+   "runs": 13,
+   "right": 2,
+   "tie": 11,
+   "none": 0,
+   "wrong": [],
+   "smallest_wrong": 9
+  }
+ },
+ "smallest_full": {
+  "Germany, all plants": "C",
+  "Germany, public supply": "C",
+  "Sweden, energy method": "C",
+  "Sweden, second method": "C",
+  "United States, 1997-2003": "A",
+  "United States, 2004-2008": "C"
+ },
+ "windows_other": {
+  "Germany, all plants|5": {
+   "runs": 18,
+   "right": 17,
+   "tie": 1,
+   "none": 0,
+   "wrong": 0,
+   "smallest_wrong": 0
+  },
+  "Germany, all plants|10": {
+   "runs": 13,
+   "right": 13,
+   "tie": 0,
+   "none": 0,
+   "wrong": 0,
+   "smallest_wrong": 0
+  },
+  "Germany, all plants|15": {
+   "runs": 8,
+   "right": 8,
+   "tie": 0,
+   "none": 0,
+   "wrong": 0,
+   "smallest_wrong": 0
+  },
+  "Germany, all plants|20": {
+   "runs": 3,
+   "right": 3,
+   "tie": 0,
+   "none": 0,
+   "wrong": 0,
+   "smallest_wrong": 0
+  },
+  "Germany, public supply|5": {
+   "runs": 18,
+   "right": 15,
+   "tie": 3,
+   "none": 0,
+   "wrong": 0,
+   "smallest_wrong": 0
+  },
+  "Germany, public supply|10": {
+   "runs": 13,
+   "right": 13,
+   "tie": 0,
+   "none": 0,
+   "wrong": 0,
+   "smallest_wrong": 0
+  },
+  "Germany, public supply|15": {
+   "runs": 8,
+   "right": 8,
+   "tie": 0,
+   "none": 0,
+   "wrong": 0,
+   "smallest_wrong": 0
+  },
+  "Germany, public supply|20": {
+   "runs": 3,
+   "right": 3,
+   "tie": 0,
+   "none": 0,
+   "wrong": 0,
+   "smallest_wrong": 0
+  },
+  "Sweden, energy method|5": {
+   "runs": 3,
+   "right": 3,
+   "tie": 0,
+   "none": 0,
+   "wrong": 0,
+   "smallest_wrong": 0
+  },
+  "Sweden, second method|5": {
+   "runs": 3,
+   "right": 3,
+   "tie": 0,
+   "none": 0,
+   "wrong": 0,
+   "smallest_wrong": 0
+  }
+ }
+}

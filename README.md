@@ -1,10 +1,10 @@
-# Data and code for "What Published Cogeneration Statistics Reveal about Their Allocation Rules"
+# Data and code for "Inverse identification of fuel allocation rule families from published cogeneration statistics"
 
 Jin Yoo, Jeongyun Kim, Doo-Hee Lee, Ku Kang
 
 ## Reproduce the results
 1. Install Python 3.10 or later, then `pip install -r requirements.txt`.
-2. Run `python run_all.py` in this folder (about two minutes).
+2. Run `python run_all.py` in this folder (about five minutes).
 3. The last line reads "all ... values reproduced" when every value agrees with `expected/`. The report is saved in `run_report.txt` and the figures in `figure/`.
 
 ## Contents
@@ -18,6 +18,14 @@ Jin Yoo, Jeongyun Kim, Doo-Hee Lee, Ku Kang
 | `code/15_gulf_feasibility.py` | Abu Dhabi and Dubai |
 | `code/21`, `29`, `35`, `36` | Effect of the rule on the factor, and mixing of factors |
 | `code/30_sensitivity.py` | Sensitivity of the verdicts |
+| `code/46_aggregation.py` | Summation of plants, with and without a cap on shares |
+| `code/53_family_c_shift.py` | Exact shift of a family C share on totals (SI S1.4), checked on state and national totals |
+| `code/51_revision_mixing_fig.py` | Figure 2: Danish revision and combined factors |
+| `code/50_leave_one_out_windows.py` | Verdicts without single observations and for runs of several lengths |
+| `code/49_dependent_errors.py` | Simulation with dependent errors and rounding |
+| `code/48_danish_revision.py` | Same years in two Danish editions, input in `data/danish_editions.csv` |
+| `code/47_simulate_nocap.py` | Main simulation without the cap |
+| `code/44_constant_share.py` | Check for a fixed share of fuel, added after the confirmation |
 | `code/17`, `19`, `21`, `22`, `27` | Figures |
 | `code/42_independent_check.js` | Recomputation of the constants and verdicts in a second language (Node.js, optional) |
 | `code/11_validate_load.py` | Shows how `data/valid_panels.csv` was made. Not run by `run_all.py`, because it needs the Danish file (see below). |

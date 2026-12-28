@@ -51,9 +51,8 @@ print([ (c,a[ix[c]]) for c in b if any(w in c for w in('CHP','THR','ELCA','HTI',
 for r in it:
     if r[ix['CHPFLAG']]!='Yes': continue
     al,H,P=r[ix['ELCALLOC']],r[ix['USETHRMO']],r[ix['PLNGENAN']]
-    F=r[ix['UNHTI']] if 'UNHTI' in ix else None
+    F=r[ix['UNHTIT']]  # total heat input before allocation, combustion and other units; UNHTI (combustion only) was used until 2026-12-27
     if None in(al,H,P) or not isinstance(al,(int,float)) : continue
-    F=(r[ix['PLHTIANT']] if 'PLHTIANT' in ix else r[ix['PLHTIAN']]) if F is None else F
     if F and 0<al<1 and H>0 and P>0: add('US eGRID plants',str(r[ix['ORISPL']]),'2023',F*al/3.412,F*(1-al)/3.412,P,H/3.412)
 with open('data/valid_panels.csv','w',newline='') as f:
     w=csv.writer(f); w.writerow('panel unit year F P H s'.split()); w.writerows(rows)

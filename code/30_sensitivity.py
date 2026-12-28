@@ -37,12 +37,14 @@ def simr(c,r):
 out={'thr':[]}; print('cap ratio | right/tie/none/wrong: '+' | '.join(G)+' | sim right,wrong A B C')
 for c,r in((.05,.5),(.03,.5),(.04,.5),(.07,.5),(.10,.5),(.05,.3),(.05,.4),(.05,.6),(.05,.7),(.05,.8)):
     row=dict(cap=c,ratio=r,**{k:cnt(O[k],c,r) for k in G},sim=simr(c,r)); out['thr'].append(row); print(c,r,{k:row[k] for k in G},row['sim'])
+# comparison: always name the family with the smallest RMSE, no limit and no TIE
+row=dict(cap=None,ratio=1.0,**{k:cnt(O[k],9e9,1.) for k in G},sim=simr(9e9,1.)); out['smallest']=row; print('smallest RMSE',{k:row[k] for k in G},row['sim'])
 # coincidence condition
 print('\nresidual of F = H/a + P/b (relative), true-rule verdict rate')
 out['plane']={}; S=json.load(open('data/simulate.json'))['by_panel']
 for b,(ser,D) in BASE.items():
     F,P,H=D[:,:3].T; X=np.c_[H/F,P/F]; co,*_=np.linalg.lstsq(X,np.ones(len(F)),rcond=None); e=float(np.sqrt(np.mean((X@co-1)**2))); r=[S[b][f][0] for f in 'ABC']; out['plane'][b]=[e,*r]; print(f'{b:16s} {100*e:6.2f}%  a={1/co[0]:.2f} b={1/co[1]:.2f}  right A/B/C {[round(100*x) for x in r]}')
-a=np.array(list(out['plane'].values())); rk=lambda v:np.argsort(np.argsort(v)); print('Spearman',[round(float(np.corrcoef(rk(a[:,0]),rk(a[:,i]))[0,1]),2) for i in(1,2,3)]); sp=json.load(open('data/spread.json')); v=[sp[k] for k in out['plane']]; print('Spearman of P/H spread',[round(float(np.corrcoef(rk(np.array(v)),rk(a[:,i]))[0,1]),2) for i in(1,2,3)])
+a=np.array(list(out['plane'].values())); rk=lambda v:np.array([(np.sum(v<x)+np.sum(v<=x)+1)/2 for x in v]); print('Spearman',[round(float(np.corrcoef(rk(a[:,0]),rk(a[:,i]))[0,1]),2) for i in(1,2,3)]); sp=json.load(open('data/spread.json')); v=[sp[k] for k in out['plane']]; print('Spearman of P/H spread',[round(float(np.corrcoef(rk(np.array(v)),rk(a[:,i]))[0,1]),2) for i in(1,2,3)])
 # exact check: build F on the plane -> all three fit perfectly
 P=rng.uniform(1,5,30);H=rng.uniform(1,5,30);F=H/.9+P/.45; print('on plane, rmse',[f"{fit(np.c_[F,P,H,H/(.9*F)])[f][1]:.1e}" for f in 'ABC'],'c',round(float(fit(np.c_[F,P,H,H/(.9*F)])['C'][0]),3))
 json.dump(out,open('data/sensitivity.json','w'),indent=1)

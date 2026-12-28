@@ -11,39 +11,39 @@ usable base-rule pairs:
 
 equal panel weight: right / tie / none / wrong %
  A noise 0.0% n= 5 panels=9   99.1 /   0.1 /   0.8 /   0.0 
- A noise 0.0% n=10 panels=9   98.2 /   0.1 /   1.6 /   0.0 
- A noise 0.0% n=20 panels=8   97.0 /   0.1 /   2.9 /   0.0 
- A noise 0.5% n= 5 panels=9   72.6 /  26.0 /   0.9 /   0.6 
- A noise 0.5% n=10 panels=9   83.2 /  15.4 /   1.5 /   0.0 
- A noise 0.5% n=20 panels=8   94.0 /   3.1 /   2.9 /   0.0 
- A noise 1.0% n= 5 panels=9   57.5 /  40.1 /   0.8 /   1.6 
- A noise 1.0% n=10 panels=9   59.9 /  38.5 /   1.5 /   0.1   <- primary
- A noise 1.0% n=20 panels=8   68.1 /  28.9 /   3.0 /   0.0 
- A noise 2.0% n= 5 panels=9   44.5 /  51.6 /   0.8 /   3.2 
- A noise 2.0% n=10 panels=9   44.1 /  53.9 /   1.6 /   0.4 
- A noise 2.0% n=20 panels=8   49.6 /  47.2 /   3.3 /   0.0 
- B noise 0.0% n= 5 panels=9   98.4 /   0.2 /   1.3 /   0.1 
- B noise 0.0% n=10 panels=9   97.6 /   0.3 /   2.1 /   0.0 
- B noise 0.0% n=20 panels=8   95.9 /   0.2 /   3.9 /   0.0 
- B noise 0.5% n= 5 panels=9   74.8 /  23.3 /   1.2 /   0.6 
- B noise 0.5% n=10 panels=9   84.9 /  12.8 /   2.3 /   0.0 
- B noise 0.5% n=20 panels=8   94.6 /   1.1 /   4.4 /   0.0 
- B noise 1.0% n= 5 panels=9   55.3 /  41.7 /   1.2 /   1.7 
- B noise 1.0% n=10 panels=9   58.6 /  39.0 /   2.3 /   0.2   <- primary
- B noise 1.0% n=20 panels=8   69.1 /  26.6 /   4.3 /   0.0 
- B noise 2.0% n= 5 panels=9   39.4 /  56.0 /   1.2 /   3.3 
- B noise 2.0% n=10 panels=9   40.0 /  57.0 /   2.3 /   0.7 
- B noise 2.0% n=20 panels=8   44.7 /  50.7 /   4.6 /   0.0 
+ A noise 0.0% n=10 panels=9   98.5 /   0.1 /   1.4 /   0.0 
+ A noise 0.0% n=20 panels=8   97.3 /   0.1 /   2.5 /   0.0 
+ A noise 0.5% n= 5 panels=9   72.7 /  26.0 /   0.8 /   0.6 
+ A noise 0.5% n=10 panels=9   83.3 /  15.4 /   1.3 /   0.0 
+ A noise 0.5% n=20 panels=8   94.3 /   3.2 /   2.5 /   0.0 
+ A noise 1.0% n= 5 panels=9   57.6 /  40.1 /   0.7 /   1.6 
+ A noise 1.0% n=10 panels=9   60.0 /  38.5 /   1.4 /   0.1   <- primary
+ A noise 1.0% n=20 panels=8   68.3 /  28.9 /   2.8 /   0.0 
+ A noise 2.0% n= 5 panels=9   44.6 /  51.6 /   0.6 /   3.2 
+ A noise 2.0% n=10 panels=9   44.2 /  53.9 /   1.4 /   0.4 
+ A noise 2.0% n=20 panels=8   49.9 /  47.2 /   3.0 /   0.0 
+ B noise 0.0% n= 5 panels=9   98.5 /   0.2 /   1.2 /   0.1 
+ B noise 0.0% n=10 panels=9   97.7 /   0.3 /   2.0 /   0.0 
+ B noise 0.0% n=20 panels=8   96.2 /   0.2 /   3.6 /   0.0 
+ B noise 0.5% n= 5 panels=9   75.0 /  23.4 /   1.0 /   0.6 
+ B noise 0.5% n=10 panels=9   85.0 /  12.8 /   2.1 /   0.0 
+ B noise 0.5% n=20 panels=8   94.9 /   1.1 /   4.0 /   0.0 
+ B noise 1.0% n= 5 panels=9   55.4 /  41.7 /   1.1 /   1.7 
+ B noise 1.0% n=10 panels=9   58.7 /  39.0 /   2.1 /   0.2   <- primary
+ B noise 1.0% n=20 panels=8   69.5 /  26.6 /   4.0 /   0.0 
+ B noise 2.0% n= 5 panels=9   39.5 /  56.0 /   1.1 /   3.3 
+ B noise 2.0% n=10 panels=9   40.1 /  57.0 /   2.1 /   0.7 
+ B noise 2.0% n=20 panels=8   45.0 /  50.7 /   4.3 /   0.0 
  C noise 0.0% n= 5 panels=9  100.0 /   0.0 /   0.0 /   0.0 
  C noise 0.0% n=10 panels=9  100.0 /   0.0 /   0.0 /   0.0 
  C noise 0.0% n=20 panels=8  100.0 /   0.0 /   0.0 /   0.0 
  C noise 0.5% n= 5 panels=9   77.8 /  21.8 /   0.0 /   0.4 
  C noise 0.5% n=10 panels=9   88.7 /  11.3 /   0.0 /   0.0 
  C noise 0.5% n=20 panels=8   97.4 /   2.6 /   0.0 /   0.0 
- C noise 1.0% n= 5 panels=9   63.4 /  35.9 /   0.0 /   0.8 
+ C noise 1.0% n= 5 panels=9   63.3 /  35.9 /   0.0 /   0.8 
  C noise 1.0% n=10 panels=9   71.2 /  28.8 /   0.0 /   0.0   <- primary
  C noise 1.0% n=20 panels=8   84.5 /  15.4 /   0.0 /   0.0 
- C noise 2.0% n= 5 panels=9   49.7 /  49.1 /   0.0 /   1.1 
+ C noise 2.0% n= 5 panels=9   49.7 /  49.2 /   0.0 /   1.1 
  C noise 2.0% n=10 panels=9   53.3 /  46.7 /   0.0 /   0.0 
  C noise 2.0% n=20 panels=8   60.7 /  39.4 /   0.0 /   0.0 
 
@@ -52,41 +52,41 @@ primary cell by panel (right/wrong %)
  UK national     {'A': '35/0', 'B': '27/0', 'C': '53/0'}
  UK technology   {'A': '96/0', 'B': '96/0', 'C': '99/0'}
  UK sectors      {'A': '100/0', 'B': '98/0', 'C': '100/0'}
- US plants       {'A': '88/0', 'B': '82/0', 'C': '100/0'}
+ US plants       {'A': '90/0', 'B': '84/0', 'C': '100/0'}
  Germany all     {'A': '7/0', 'B': '8/1', 'C': '24/0'}
  Germany public  {'A': '43/0', 'B': '46/0', 'C': '67/0'}
  Sweden          {'A': '23/0', 'B': '23/0', 'C': '34/0'}
  US 1997-2008    {'A': '99/0', 'B': '99/0', 'C': '100/0'}
 
 plants to states (52), full panel and 300 draws of 10 states, noise 1%
-  het 0.00 A 0.80 full=NONE implied 1.258 (+57%) clipped plants 2% | right 49 wrong 5
-  het 0.00 A 0.90 full=NONE implied 1.387 (+54%) clipped plants 2% | right 48 wrong 4
-  het 0.00 A 1.25 full=NONE implied 1.810 (+45%) clipped plants 1% | right 57 wrong 0
-  het 0.00 A 2.00 full=NONE implied 2.570 (+29%) clipped plants 1% | right 78 wrong 0
-  het 0.00 B 0.35 full=NONE implied 0.482 (+38%) clipped plants 13% | right 43 wrong 1
-  het 0.00 B 0.40 full=NONE implied 0.528 (+32%) clipped plants 5% | right 50 wrong 0
-  het 0.00 B 0.45 full=NONE implied 0.578 (+28%) clipped plants 3% | right 63 wrong 0
-  het 0.00 B 0.50 full=NONE implied 0.628 (+26%) clipped plants 2% | right 72 wrong 0
-  het 0.00 B 0.55 full=NONE implied 0.680 (+24%) clipped plants 1% | right 76 wrong 0
-  het 0.00 C 1.00 full=C    implied 1.264 (+26%) clipped plants 0% | right 52 wrong 1
-  het 0.00 C 1.50 full=C    implied 1.683 (+12%) clipped plants 0% | right 70 wrong 0
-  het 0.00 C 2.00 full=C    implied 2.077 (+4%) clipped plants 0% | right 82 wrong 0
-  het 0.00 C 3.00 full=C    implied 2.827 (-6%) clipped plants 0% | right 93 wrong 0
-  het 0.00 C 5.00 full=C    implied 4.256 (-15%) clipped plants 0% | right 78 wrong 0
-  het 0.05 A 0.80 full=NONE implied 1.249 (+56%) clipped plants 4% | right 40 wrong 6
-  het 0.05 A 0.90 full=NONE implied 1.384 (+54%) clipped plants 2% | right 40 wrong 5
-  het 0.05 A 1.25 full=NONE implied 1.801 (+44%) clipped plants 1% | right 62 wrong 0
-  het 0.05 A 2.00 full=NONE implied 2.568 (+28%) clipped plants 1% | right 86 wrong 0
-  het 0.05 B 0.35 full=NONE implied 0.480 (+37%) clipped plants 13% | right 43 wrong 0
-  het 0.05 B 0.40 full=NONE implied 0.526 (+32%) clipped plants 6% | right 61 wrong 0
-  het 0.05 B 0.45 full=NONE implied 0.578 (+28%) clipped plants 3% | right 64 wrong 0
-  het 0.05 B 0.50 full=NONE implied 0.628 (+26%) clipped plants 2% | right 72 wrong 0
-  het 0.05 B 0.55 full=NONE implied 0.676 (+23%) clipped plants 1% | right 80 wrong 0
-  het 0.05 C 1.00 full=C    implied 1.258 (+26%) clipped plants 0% | right 49 wrong 0
-  het 0.05 C 1.50 full=C    implied 1.687 (+12%) clipped plants 0% | right 67 wrong 0
-  het 0.05 C 2.00 full=C    implied 2.075 (+4%) clipped plants 0% | right 81 wrong 0
-  het 0.05 C 3.00 full=C    implied 2.823 (-6%) clipped plants 0% | right 95 wrong 0
-  het 0.05 C 5.00 full=C    implied 4.247 (-15%) clipped plants 0% | right 76 wrong 0
+  het 0.00 A 0.80 full=NONE implied 1.257 (+57%) clipped plants 2% | right 53 wrong 5
+  het 0.00 A 0.90 full=NONE implied 1.386 (+54%) clipped plants 2% | right 52 wrong 4
+  het 0.00 A 1.25 full=NONE implied 1.808 (+45%) clipped plants 1% | right 57 wrong 0
+  het 0.00 A 2.00 full=NONE implied 2.567 (+28%) clipped plants 1% | right 78 wrong 0
+  het 0.00 B 0.35 full=NONE implied 0.481 (+37%) clipped plants 13% | right 50 wrong 1
+  het 0.00 B 0.40 full=NONE implied 0.527 (+32%) clipped plants 5% | right 58 wrong 0
+  het 0.00 B 0.45 full=NONE implied 0.577 (+28%) clipped plants 2% | right 68 wrong 0
+  het 0.00 B 0.50 full=NONE implied 0.626 (+25%) clipped plants 1% | right 76 wrong 0
+  het 0.00 B 0.55 full=NONE implied 0.677 (+23%) clipped plants 1% | right 77 wrong 0
+  het 0.00 C 1.00 full=C    implied 1.263 (+26%) clipped plants 0% | right 51 wrong 1
+  het 0.00 C 1.50 full=C    implied 1.682 (+12%) clipped plants 0% | right 70 wrong 0
+  het 0.00 C 2.00 full=C    implied 2.076 (+4%) clipped plants 0% | right 80 wrong 0
+  het 0.00 C 3.00 full=C    implied 2.826 (-6%) clipped plants 0% | right 93 wrong 0
+  het 0.00 C 5.00 full=C    implied 4.255 (-15%) clipped plants 0% | right 78 wrong 0
+  het 0.05 A 0.80 full=NONE implied 1.248 (+56%) clipped plants 4% | right 46 wrong 6
+  het 0.05 A 0.90 full=NONE implied 1.383 (+54%) clipped plants 2% | right 44 wrong 5
+  het 0.05 A 1.25 full=NONE implied 1.800 (+44%) clipped plants 1% | right 63 wrong 0
+  het 0.05 A 2.00 full=NONE implied 2.565 (+28%) clipped plants 1% | right 86 wrong 0
+  het 0.05 B 0.35 full=NONE implied 0.479 (+37%) clipped plants 13% | right 45 wrong 0
+  het 0.05 B 0.40 full=NONE implied 0.525 (+31%) clipped plants 5% | right 64 wrong 0
+  het 0.05 B 0.45 full=NONE implied 0.577 (+28%) clipped plants 2% | right 66 wrong 0
+  het 0.05 B 0.50 full=NONE implied 0.626 (+25%) clipped plants 2% | right 77 wrong 0
+  het 0.05 B 0.55 full=NONE implied 0.674 (+23%) clipped plants 1% | right 82 wrong 0
+  het 0.05 C 1.00 full=C    implied 1.257 (+26%) clipped plants 0% | right 49 wrong 0
+  het 0.05 C 1.50 full=C    implied 1.686 (+12%) clipped plants 0% | right 65 wrong 0
+  het 0.05 C 2.00 full=C    implied 2.074 (+4%) clipped plants 0% | right 77 wrong 0
+  het 0.05 C 3.00 full=C    implied 2.821 (-6%) clipped plants 0% | right 95 wrong 0
+  het 0.05 C 5.00 full=C    implied 4.246 (-15%) clipped plants 0% | right 77 wrong 0
 
 Gulf: could these years ever decide?
  Dubai     imposed A at 2.81: right/tie/wrong at 0,0.5,1,2% noise: ['100/0/0', '95/5/0', '43/57/0', '11/87/2']

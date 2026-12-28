@@ -9,5 +9,5 @@ DK coal 1999-2021 excl. 2019         22 A 1.992/0.04  B 0.440/1.41  C 4.512/0.16
 DK coal 2022-2025                     4 A 1.246/0.07  B 0.520/3.44  C 2.382/0.83 too few 
 UK national 1994-2025                32 A 0.874/1.49  B 0.490/2.15  C 1.799/0.93 TIE 
 UK technology x fuel                642 A 0.864/14.99  B 0.480/10.58  C 1.836/2.81 C 
-US eGRID 2023 plants                733 A 23.936/62.53  B 1.296/39.45  C 1.334/0.00 C 
-largest relative difference in a constant 3.36e-8 US eGRID 2023 plants A | confirmation verdicts that differ 0
+US eGRID 2023 plants                733 A 20.066/62.43  B 0.914/34.19  C 1.334/0.00 C 
+largest relative difference in a constant 4.84e-8 US eGRID 2023 plants A | confirmation verdicts that differ 0
